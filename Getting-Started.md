@@ -65,7 +65,7 @@ Nước tinh khiết sau đó có thể được kết hợp với đường và
 <img src="https://raw.githubusercontent.com/f1nnie2210/MC-SV-1.19.2/main/images/canteen-beetroot-filled-recipe.png" width="247" height="139" alt="Canteen beetroot filled recipe"/>
 
 ## 3. Crafting Spartan Weapon
-Các loại vũ khí thuần túy của Minecraft, mặc dù nhìn chung khá ổn, nhưng lại hoạt động kém trong một số tình huống nhất định. Để chuyên biệt hóa phong cách chơi của bạn và tạo ra các chiến lược chiến đấu độc đáo, bạn sẽ cần một số vũ khí đặc biệt. [Spartan weapons]().
+Các loại vũ khí thuần túy của Minecraft, mặc dù nhìn chung khá ổn, nhưng lại hoạt động kém trong một số tình huống nhất định. Để chuyên biệt hóa phong cách chơi của bạn và tạo ra các chiến lược chiến đấu độc đáo, bạn sẽ cần một số vũ khí đặc biệt. [Spartan weapons](https://github.com/f1nnie2210/MC-SV-1.19.2/wiki/Spartan-Weaponry).
 
 Để chế tạo chúng, trước tiên hãy tạo tay cầm.<br>
 <img src="https://raw.githubusercontent.com/f1nnie2210/MC-SV-1.19.2/main/images/handle-string-recipe.png" width="248" height="140" alt="Handle string recipe"/>
