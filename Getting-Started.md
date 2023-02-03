@@ -76,7 +76,7 @@ Cây cọc cần thiết cho một số công thức vũ khí. Công thức củ
 <img src="https://raw.githubusercontent.com/f1nnie2210/MC-SV-1.19.2/main/images/pole-leather-recipe.png" width="248" height="140" alt="Pole leather recipe"/>
 <img src="https://raw.githubusercontent.com/f1nnie2210/MC-SV-1.19.2/main/images/pole-wool-recipe.png" width="248" height="140" alt="Pole wool recipe"/><br>
 
-Sau khi có tay cầm và cọc, bạn có thể bắt đầu chế tạo vũ khí Spartan. Vũ khí Spartan được làm từ các vật liệu giống như vũ khí vanilla của chúng (gỗ, đá, sắt, v.v.). Thông tin chi tiết về vũ khí Spartan, bao gồm cả chỉ số của chúng, có thể tìm thấy tại đây. [here](https://github.com/f1nnie2210/MC-SV-1.19.2/wiki/Spartan-Weaponry).
+Sau khi có tay cầm và cọc, bạn có thể bắt đầu chế tạo vũ khí Spartan. Vũ khí Spartan được làm từ các vật liệu giống như vũ khí vanilla của chúng (gỗ, đá, sắt, v.v.). Thông tin chi tiết về vũ khí Spartan, bao gồm cả chỉ số của chúng, có thể tìm thấy tại [đây](https://github.com/f1nnie2210/MC-SV-1.19.2/wiki/Spartan-Weaponry).
 
 ## 4. Getting Baubles
 Nếu bạn đã khám phá và chiến đấu với nhiều mob, bạn có thể tình cờ tìm thấy một vật liệu quý hiếm gọi là <img src="https://raw.githubusercontent.com/f1nnie2210/MC-SV-1.19.2/main/images/spectral-silt-item.png" width="16" height="16" alt="Spectral silt item"/> spectral silt (phù sa quang phổ).  
