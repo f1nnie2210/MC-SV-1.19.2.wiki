@@ -4,6 +4,8 @@ Dựa vào mod RLCraft trên Forge, mở rộng các loại vũ khí bao gồm n
 
 Hầu hết các loại vũ khí này có thể được chế tạo từ bảy nguyên liệu công cụ vanilla và mỗi loại vũ khí có các thuộc tính khác nhau giúp chiến đấu trong một số tình huống nhất định, chẳng hạn như tăng tầm đánh, tăng sát thương, v.v.
 
+Lưu ý rằng, tất cả vũ khí đều có thể sử dụng ở cả 2 tay.
+
 ## Basic Materials
 Để chế tạo bất kỳ vũ khí Spartan nào, bạn sẽ cần chế tạo một tay cầm hoặc một cây cọc.
 
