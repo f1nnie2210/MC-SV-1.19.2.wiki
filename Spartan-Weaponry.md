@@ -1,5 +1,5 @@
 Một kho vũ khí hoàn toàn mới dành cho Minecraft.<br><br>
-Dựa trên mod RLCraft trên Forge, mở rộng các loại vũ khí bao gồm nhiều loại kiếm và vũ khí tầm xa.
+Dựa vào mod RLCraft trên Forge, mở rộng các loại vũ khí bao gồm nhiều loại kiếm và vũ khí tầm xa.
 
 
 Hầu hết các loại vũ khí này có thể được chế tạo từ bảy nguyên liệu công cụ vanilla và mỗi loại vũ khí có các thuộc tính khác nhau giúp chiến đấu trong một số tình huống nhất định, chẳng hạn như tăng tầm đánh, tăng sát thương, v.v.
